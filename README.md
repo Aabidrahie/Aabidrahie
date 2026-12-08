@@ -46,7 +46,7 @@ I enjoy building practical solutions, experimenting with new technologies, mento
 - Packet Sniffing and Network Monitoring
 - Web Security and Automation
 
-**Tools & Technologies:**
+Tools & Technologies:
 
 ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
 ![Nmap](https://img.shields.io/badge/Nmap-2E8B57?style=for-the-badge)
