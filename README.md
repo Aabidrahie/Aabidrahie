@@ -2,7 +2,7 @@
 
 ### 🎓 Assistant Professor | AI & Cybersecurity Researcher | Linux & DevOps Enthusiast
 
-I am an Assistant Professor at Lovely Professional University (LPU), passionate about teaching, research, and exploring emerging technologies. My interests lie at the intersection of Artificial Intelligence, Cybersecurity, Machine Learning, and Computing Systems.
+I am an Assistant Professor, passionate about teaching, research, and exploring emerging technologies. My interests lie at the intersection of Artificial Intelligence, Cybersecurity, Machine Learning, and Computing Systems.
 
 I enjoy building practical solutions, experimenting with new technologies, mentoring students, and transforming theoretical concepts into real-world applications.
 
@@ -10,7 +10,7 @@ I enjoy building practical solutions, experimenting with new technologies, mento
 
 ## 🚀 About Me
 
-- 🎓 Assistant Professor at Lovely Professional University
+- 🎓 Assistant Professor
 - 👨‍🏫 Teaching Artificial Intelligence, Operating Systems, Linux Administration, and Game Development.
 - 🔐 Exploring Cybersecurity, Ethical Hacking, Network Security, and Intrusion Detection Systems.
 - 🤖 Interested in AI/ML applications, intelligent automation, and data-driven solutions.
